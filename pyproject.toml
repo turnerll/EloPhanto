@@ -54,7 +54,7 @@ mcp = [
 ]
 desktop = [
     "pyautogui>=0.9.54",
-    "aiohttp>=3.9.0",
+    "aiohttp>=3.14.3",
 ]
 
 [project.scripts]
